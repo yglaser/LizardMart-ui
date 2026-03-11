@@ -1,0 +1,30 @@
+.pageTitle {
+	margin: 0 0 1rem;
+	font-size: clamp(1.75rem, 3vw, 2.4rem);
+	font-weight: 700;
+	color: #0f172a;
+	letter-spacing: -0.02em;
+}
+
+.filtersCard :global(.ant-card-body) {
+	padding: 1.25rem 1.5rem;
+}
+
+.filtersCard {
+	margin-bottom: 1.5rem;
+	border-radius: 18px;
+	border: 1px solid rgba(15, 23, 42, 0.08) !important;
+	box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+	background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+}
+
+.loadingState,
+.emptyState {
+	text-align: center;
+	padding: 3rem 1rem;
+	color: #475467;
+}
+
+.errorState {
+	margin-bottom: 1.5rem;
+}

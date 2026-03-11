@@ -1,0 +1,50 @@
+.card {
+	width: 100%;
+	min-height: 380px;
+	border-radius: 20px !important;
+	border: 1px solid rgba(15, 23, 42, 0.08) !important;
+	transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+}
+
+.cover {
+	position: relative;
+	height: 200px;
+	overflow: hidden;
+	border-radius: 18px 18px 0 0;
+	background: #f0f4ff;
+}
+
+.image {
+	object-fit: cover;
+}
+
+.metaRow {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	min-height: 40px;
+	gap: 0.5rem;
+}
+
+.priceTag,
+.categoryTag {
+	border-radius: 999px;
+	padding: 0 0.75rem;
+	font-weight: 600;
+	text-transform: capitalize;
+}
+
+.categoryTag {
+	background: rgba(22, 119, 255, 0.15);
+	color: #1554b3;
+}
+
+.addButton {
+	margin: 0 auto;
+	display: block;
+}
